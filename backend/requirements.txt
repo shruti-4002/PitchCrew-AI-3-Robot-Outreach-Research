@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langgraph
+google-genai
+pydantic
+httpx
+beautifulsoup4
+ddgs
+python-dotenv

@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@keyframes walkWaddle {
+  0%, 100% {
+    transform: translateY(0px) rotate(-5deg);
+  }
+  25% {
+    transform: translateY(-6px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(0px) rotate(5deg);
+  }
+  75% {
+    transform: translateY(-6px) rotate(0deg);
+  }
+}
+
+@keyframes leftLegSwing {
+  0%, 100% {
+    transform: rotate(-22deg);
+  }
+  50% {
+    transform: rotate(22deg);
+  }
+}
+
+@keyframes rightLegSwing {
+  0%, 100% {
+    transform: rotate(22deg);
+  }
+  50% {
+    transform: rotate(-22deg);
+  }
+}
+
+@keyframes idleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes antennaPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(1.4);
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bot-walking-body {
+  animation: walkWaddle 0.55s ease-in-out infinite;
+}
+
+.bot-idle-body {
+  animation: idleFloat 2.8s ease-in-out infinite;
+}
+
+.leg-left-walk {
+  transform-origin: 40px 72px;
+  animation: leftLegSwing 0.55s ease-in-out infinite;
+}
+
+.leg-right-walk {
+  transform-origin: 60px 72px;
+  animation: rightLegSwing 0.55s ease-in-out infinite;
+}
+
+.antenna-glow {
+  transform-origin: center;
+  animation: antennaPulse 1s ease-in-out infinite;
+}
+
+.animate-panel {
+  animation: fadeSlideUp 0.45s ease-out forwards;
+}
